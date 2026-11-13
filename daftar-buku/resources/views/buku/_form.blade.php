@@ -1,7 +1,7 @@
 {{-- Bagian form yang dipakai bersama oleh create dan edit --}}
 <div class="space-y-5">
     <div>
-          <label for="judul" class="block font-medium mb-1">Judul</label>
+         <label for="judul" class="block font-medium mb-1">Judul</label>
         <input type="text" id="judul" name="judul" value="{{ old('judul', $buku->judul ?? '') }}"
                class="w-full rounded-lg border px-3 py-2 @error('judul') border-red-500 @else border
 slate-300 @enderror">
